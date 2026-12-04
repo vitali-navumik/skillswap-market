@@ -1,0 +1,36 @@
+<div>POST to http://127.0.0.1:8080/api/offers/save</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;title&quot;: &quot;Mentoring: Administrator 1796394887352&quot;,
+    &quot;description&quot;: &quot;Practice session on Proactive with hands-on examples and feedback.&quot;,
+    &quot;category&quot;: &quot;QA Automation&quot;,
+    &quot;durationMinutes&quot;: 60,
+    &quot;priceCredits&quot;: 25,
+    &quot;status&quot;: &quot;DRAFT&quot;
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJlbG9pc2UuZW1tZXJpY2guMTc5NjM5NDg4Njg1NC5mYzgwZjRlYkB0ZXN0LmxvY2FsIiwidXNlcklkIjoxOCwicm9sZXMiOlsiTUVOVE9SIl0sImlhdCI6MTc5NjM5NDg4NywiZXhwIjoxNzk2NDgxMjg3fQ.4aba0i5ClcO-463sFq7b-xZJQ3suR80qa-TlPyGhmm3mOi06zZrL1ct-Y6l2XAdr</div>
+            <div>Accept: */*</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;http://127.0.0.1:8080/api/offers/save&#39; -H &#39;Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJlbG9pc2UuZW1tZXJpY2guMTc5NjM5NDg4Njg1NC5mYzgwZjRlYkB0ZXN0LmxvY2FsIiwidXNlcklkIjoxOCwicm9sZXMiOlsiTUVOVE9SIl0sImlhdCI6MTc5NjM5NDg4NywiZXhwIjoxNzk2NDgxMjg3fQ.4aba0i5ClcO-463sFq7b-xZJQ3suR80qa-TlPyGhmm3mOi06zZrL1ct-Y6l2XAdr&#39; -H &#39;Accept: */*&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;title&quot;: &quot;Mentoring: Administrator 1796394887352&quot;,
+    &quot;description&quot;: &quot;Practice session on Proactive with hands-on examples and feedback.&quot;,
+    &quot;category&quot;: &quot;QA Automation&quot;,
+    &quot;durationMinutes&quot;: 60,
+    &quot;priceCredits&quot;: 25,
+    &quot;status&quot;: &quot;DRAFT&quot;
+}&#39;
+    </div>
+
