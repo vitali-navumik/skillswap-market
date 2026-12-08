@@ -1,0 +1,44 @@
+<div>POST to http://127.0.0.1:8080/api/users/update</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;publicId&quot;: &quot;d35c4686-68e7-43f2-9d89-3961ad45df2b&quot;,
+    &quot;email&quot;: &quot;updated.jefferey.hammes.1796752670068.107cc919@test.local&quot;,
+    &quot;firstName&quot;: &quot;AutoGaylord&quot;,
+    &quot;lastName&quot;: &quot;AutoRenner&quot;,
+    &quot;password&quot;: null,
+    &quot;displayName&quot;: &quot;AutoGaylord AutoRenner&quot;,
+    &quot;roles&quot;: [
+        &quot;STUDENT&quot;
+    ],
+    &quot;status&quot;: &quot;ACTIVE&quot;
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJuYXRoYW5pZWwuc2ltb25pcy4xNzk2NzUyNjY5NDc5Ljc0ZWI2NWU1QHRlc3QubG9jYWwiLCJyb2xlcyI6WyJBRE1JTiJdLCJ1c2VySWQiOjIxLCJpYXQiOjE3OTY3NTI2NjksImV4cCI6MTc5NjgzOTA2OX0.PGgeatIsYUM_T2yN4L3xB-su4Js9-6ACGYwxeF0mtwqC9C-xbX3rWO_iwENeICvj</div>
+            <div>Accept: */*</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;http://127.0.0.1:8080/api/users/update&#39; -H &#39;Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJuYXRoYW5pZWwuc2ltb25pcy4xNzk2NzUyNjY5NDc5Ljc0ZWI2NWU1QHRlc3QubG9jYWwiLCJyb2xlcyI6WyJBRE1JTiJdLCJ1c2VySWQiOjIxLCJpYXQiOjE3OTY3NTI2NjksImV4cCI6MTc5NjgzOTA2OX0.PGgeatIsYUM_T2yN4L3xB-su4Js9-6ACGYwxeF0mtwqC9C-xbX3rWO_iwENeICvj&#39; -H &#39;Accept: */*&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;publicId&quot;: &quot;d35c4686-68e7-43f2-9d89-3961ad45df2b&quot;,
+    &quot;email&quot;: &quot;updated.jefferey.hammes.1796752670068.107cc919@test.local&quot;,
+    &quot;firstName&quot;: &quot;AutoGaylord&quot;,
+    &quot;lastName&quot;: &quot;AutoRenner&quot;,
+    &quot;password&quot;: null,
+    &quot;displayName&quot;: &quot;AutoGaylord AutoRenner&quot;,
+    &quot;roles&quot;: [
+        &quot;STUDENT&quot;
+    ],
+    &quot;status&quot;: &quot;ACTIVE&quot;
+}&#39;
+    </div>
+
