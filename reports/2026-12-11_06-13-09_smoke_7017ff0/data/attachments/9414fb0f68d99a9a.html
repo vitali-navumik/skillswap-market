@@ -1,0 +1,44 @@
+<div>POST to http://127.0.0.1:8080/api/users/update</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;publicId&quot;: &quot;bb748fa8-852f-40aa-b9fb-b2377f127073&quot;,
+    &quot;email&quot;: &quot;calvin.donnelly.1796969562890.5b8aeaba@test.local&quot;,
+    &quot;firstName&quot;: &quot;AutoDerick&quot;,
+    &quot;lastName&quot;: &quot;AutoThompson&quot;,
+    &quot;password&quot;: null,
+    &quot;displayName&quot;: &quot;AutoDerick AutoThompson&quot;,
+    &quot;roles&quot;: [
+        &quot;STUDENT&quot;
+    ],
+    &quot;status&quot;: &quot;INACTIVE&quot;
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJzeWx2ZXN0ZXIuYm95bGUuMTc5Njk2OTU2MjA1NC40OGI0YjJiY0B0ZXN0LmxvY2FsIiwicm9sZXMiOlsiQURNSU4iXSwidXNlcklkIjoyNywiaWF0IjoxNzk2OTY5NTYyLCJleHAiOjE3OTcwNTU5NjJ9.CutxTlfvuUrzrGimVIkL3WJ1VK4ICtT1CxmR3K0yY5cPBTatiH_w5jS9XcZDezTW</div>
+            <div>Accept: */*</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;http://127.0.0.1:8080/api/users/update&#39; -H &#39;Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJzeWx2ZXN0ZXIuYm95bGUuMTc5Njk2OTU2MjA1NC40OGI0YjJiY0B0ZXN0LmxvY2FsIiwicm9sZXMiOlsiQURNSU4iXSwidXNlcklkIjoyNywiaWF0IjoxNzk2OTY5NTYyLCJleHAiOjE3OTcwNTU5NjJ9.CutxTlfvuUrzrGimVIkL3WJ1VK4ICtT1CxmR3K0yY5cPBTatiH_w5jS9XcZDezTW&#39; -H &#39;Accept: */*&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;publicId&quot;: &quot;bb748fa8-852f-40aa-b9fb-b2377f127073&quot;,
+    &quot;email&quot;: &quot;calvin.donnelly.1796969562890.5b8aeaba@test.local&quot;,
+    &quot;firstName&quot;: &quot;AutoDerick&quot;,
+    &quot;lastName&quot;: &quot;AutoThompson&quot;,
+    &quot;password&quot;: null,
+    &quot;displayName&quot;: &quot;AutoDerick AutoThompson&quot;,
+    &quot;roles&quot;: [
+        &quot;STUDENT&quot;
+    ],
+    &quot;status&quot;: &quot;INACTIVE&quot;
+}&#39;
+    </div>
+
