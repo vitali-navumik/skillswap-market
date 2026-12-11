@@ -554,27 +554,36 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          node <<'NODE'
+          (async () => {
+            const url = `https://api.github.com/repos/${process.env.GITHUB_REPOSITORY}/actions/runs/${process.env.GITHUB_RUN_ID}/artifacts?per_page=100`;
+            const headers = {
+              Authorization: `Bearer ${process.env.GITHUB_TOKEN}`,
+              Accept: 'application/vnd.github+json'
+            };
 
-          for attempt in $(seq 1 12); do
-            response_file="$(mktemp)"
-            status="$(curl -sS -o "$response_file" -w '%{http_code}' \
-              -H "Authorization: Bearer ${GITHUB_TOKEN}" \
-              -H "Accept: application/vnd.github+json" \
-              "https://api.github.com/repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}/artifacts?per_page=100")"
+            for (let attempt = 1; attempt <= 12; attempt++) {
+              try {
+                const response = await fetch(url, { headers });
+                if (response.ok) {
+                  const payload = await response.json();
+                  if (payload.artifacts?.some((artifact) => artifact.name === 'github-pages')) {
+                    console.log('github-pages artifact is available');
+                    process.exit(0);
+                  }
+                }
+              } catch (error) {
+                console.log(`Artifact API check failed: ${error.message}`);
+              }
 
-            if [ "$status" = "200" ] && grep -Eq '"name"[[:space:]]*:[[:space:]]*"github-pages"' "$response_file"; then
-              echo "github-pages artifact is available"
-              rm -f "$response_file"
-              exit 0
-            fi
+              console.log(`Waiting for github-pages artifact... attempt ${attempt}/12`);
+              await new Promise((resolve) => setTimeout(resolve, 5000));
+            }
 
-            rm -f "$response_file"
-            echo "Waiting for github-pages artifact... attempt ${attempt}/12"
-            sleep 5
-          done
-
-          echo "github-pages artifact did not become available"
-          exit 1
+            console.error('github-pages artifact did not become available');
+            process.exit(1);
+          })();
+          NODE
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
