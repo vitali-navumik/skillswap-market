@@ -548,8 +548,47 @@ jobs:
         with:
           path: pages-site
 
-      - name: Deploy to GitHub Pages
+      - name: Wait for Pages artifact
+        id: wait-pages
         if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          node <<'NODE'
+          (async () => {
+            const url = `https://api.github.com/repos/${process.env.GITHUB_REPOSITORY}/actions/runs/${process.env.GITHUB_RUN_ID}/artifacts?per_page=100`;
+            const headers = {
+              Authorization: `Bearer ${process.env.GITHUB_TOKEN}`,
+              Accept: 'application/vnd.github+json'
+            };
+
+            for (let attempt = 1; attempt <= 12; attempt++) {
+              try {
+                const response = await fetch(url, { headers });
+                if (response.ok) {
+                  const payload = await response.json();
+                  if (payload.artifacts?.some((artifact) => artifact.name === 'github-pages')) {
+                    console.log('github-pages artifact is available');
+                    process.exit(0);
+                  }
+                }
+              } catch (error) {
+                console.log(`Artifact API check failed: ${error.message}`);
+              }
+
+              console.log(`Waiting for github-pages artifact... attempt ${attempt}/12`);
+              await new Promise((resolve) => setTimeout(resolve, 5000));
+            }
+
+            console.error('github-pages artifact did not become available');
+            process.exit(1);
+          })();
+          NODE
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Deploy to GitHub Pages
+        if: always() && steps.wait-pages.outcome == 'success'
         id: deployment
         uses: actions/deploy-pages@v4
 
