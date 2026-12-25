@@ -1,0 +1,36 @@
+<div>POST to http://127.0.0.1:8080/api/offers/save</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;title&quot;: &quot;Mentoring: Agent 1798205162191&quot;,
+    &quot;description&quot;: &quot;Practice session on Communication with hands-on examples and feedback.&quot;,
+    &quot;category&quot;: &quot;Java&quot;,
+    &quot;durationMinutes&quot;: 60,
+    &quot;priceCredits&quot;: 25,
+    &quot;status&quot;: &quot;DRAFT&quot;
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJhbnRvbmUuYWJib3R0LjE3OTgyMDUxNTcxNjcuZTBkYzhkNDlAdGVzdC5sb2NhbCIsInVzZXJJZCI6MTAsInJvbGVzIjpbIk1FTlRPUiJdLCJpYXQiOjE3OTgyMDUxMDIsImV4cCI6MTc5ODIwODc2Mn0.sw2wc3jCJBrY06Rx3J_XAm8pUXfmcDch3Vp8rcnRnSzlmWc4JtA4eNY5QHTWs1dn</div>
+            <div>Accept: */*</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;http://127.0.0.1:8080/api/offers/save&#39; -H &#39;Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJhbnRvbmUuYWJib3R0LjE3OTgyMDUxNTcxNjcuZTBkYzhkNDlAdGVzdC5sb2NhbCIsInVzZXJJZCI6MTAsInJvbGVzIjpbIk1FTlRPUiJdLCJpYXQiOjE3OTgyMDUxMDIsImV4cCI6MTc5ODIwODc2Mn0.sw2wc3jCJBrY06Rx3J_XAm8pUXfmcDch3Vp8rcnRnSzlmWc4JtA4eNY5QHTWs1dn&#39; -H &#39;Accept: */*&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;title&quot;: &quot;Mentoring: Agent 1798205162191&quot;,
+    &quot;description&quot;: &quot;Practice session on Communication with hands-on examples and feedback.&quot;,
+    &quot;category&quot;: &quot;Java&quot;,
+    &quot;durationMinutes&quot;: 60,
+    &quot;priceCredits&quot;: 25,
+    &quot;status&quot;: &quot;DRAFT&quot;
+}&#39;
+    </div>
+
