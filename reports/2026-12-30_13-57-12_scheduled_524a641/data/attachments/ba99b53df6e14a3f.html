@@ -1,0 +1,44 @@
+<div>POST to http://127.0.0.1:8080/api/users/update</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;publicId&quot;: &quot;a2aea4e5-cbd4-4589-839d-77201778e0b4&quot;,
+    &quot;email&quot;: &quot;laverne.schmidt.1798639006534.ce0d1937@test.local&quot;,
+    &quot;firstName&quot;: &quot;AutoVictor&quot;,
+    &quot;lastName&quot;: &quot;AutoLuettgen&quot;,
+    &quot;password&quot;: null,
+    &quot;displayName&quot;: &quot;AutoVictor AutoLuettgen&quot;,
+    &quot;roles&quot;: [
+        &quot;STUDENT&quot;
+    ],
+    &quot;status&quot;: &quot;INACTIVE&quot;
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJoZXJtYW4ubm9sYW4uMTc5ODYzOTAwNTY4Mi41ODU4YTgzMUB0ZXN0LmxvY2FsIiwidXNlcklkIjozMiwicm9sZXMiOlsiQURNSU4iXSwiaWF0IjoxNzk4NjM5MDA2LCJleHAiOjE3OTg3MjU0MDZ9.whDmUTnoGz4lr6XqFFG9lbbkgegsA5ojndxkyphbSLU3czBjIc4RQgA54eh2V7hV</div>
+            <div>Accept: */*</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;http://127.0.0.1:8080/api/users/update&#39; -H &#39;Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJoZXJtYW4ubm9sYW4uMTc5ODYzOTAwNTY4Mi41ODU4YTgzMUB0ZXN0LmxvY2FsIiwidXNlcklkIjozMiwicm9sZXMiOlsiQURNSU4iXSwiaWF0IjoxNzk4NjM5MDA2LCJleHAiOjE3OTg3MjU0MDZ9.whDmUTnoGz4lr6XqFFG9lbbkgegsA5ojndxkyphbSLU3czBjIc4RQgA54eh2V7hV&#39; -H &#39;Accept: */*&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;publicId&quot;: &quot;a2aea4e5-cbd4-4589-839d-77201778e0b4&quot;,
+    &quot;email&quot;: &quot;laverne.schmidt.1798639006534.ce0d1937@test.local&quot;,
+    &quot;firstName&quot;: &quot;AutoVictor&quot;,
+    &quot;lastName&quot;: &quot;AutoLuettgen&quot;,
+    &quot;password&quot;: null,
+    &quot;displayName&quot;: &quot;AutoVictor AutoLuettgen&quot;,
+    &quot;roles&quot;: [
+        &quot;STUDENT&quot;
+    ],
+    &quot;status&quot;: &quot;INACTIVE&quot;
+}&#39;
+    </div>
+

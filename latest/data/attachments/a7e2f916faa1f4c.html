@@ -1,0 +1,44 @@
+<div>POST to http://127.0.0.1:8080/api/users/update</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;publicId&quot;: &quot;a571106d-0ed1-4a26-b638-0415a8b4ac1a&quot;,
+    &quot;email&quot;: &quot;leigh.breitenberg.1798639002566.4c3aa984@test.local&quot;,
+    &quot;firstName&quot;: &quot;AutoMarcelo&quot;,
+    &quot;lastName&quot;: &quot;UpdatedLastName&quot;,
+    &quot;password&quot;: null,
+    &quot;displayName&quot;: &quot;AutoMarcelo AutoOrn&quot;,
+    &quot;roles&quot;: [
+        &quot;STUDENT&quot;
+    ],
+    &quot;status&quot;: &quot;ACTIVE&quot;
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJub2UuZmVpbC4xNzk4NjM5MDAxODI5LmNjMWNhM2MyQHRlc3QubG9jYWwiLCJ1c2VySWQiOjE2LCJyb2xlcyI6WyJBRE1JTiJdLCJpYXQiOjE3OTg2MzkwMDIsImV4cCI6MTc5ODcyNTQwMn0.lE9TY99YTa1BJcGHf8qjg3BcoHEm-Gz2HYrR_m2CK_ckynVh99TP2pKtmZjZ9TYC</div>
+            <div>Accept: */*</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;http://127.0.0.1:8080/api/users/update&#39; -H &#39;Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJub2UuZmVpbC4xNzk4NjM5MDAxODI5LmNjMWNhM2MyQHRlc3QubG9jYWwiLCJ1c2VySWQiOjE2LCJyb2xlcyI6WyJBRE1JTiJdLCJpYXQiOjE3OTg2MzkwMDIsImV4cCI6MTc5ODcyNTQwMn0.lE9TY99YTa1BJcGHf8qjg3BcoHEm-Gz2HYrR_m2CK_ckynVh99TP2pKtmZjZ9TYC&#39; -H &#39;Accept: */*&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;publicId&quot;: &quot;a571106d-0ed1-4a26-b638-0415a8b4ac1a&quot;,
+    &quot;email&quot;: &quot;leigh.breitenberg.1798639002566.4c3aa984@test.local&quot;,
+    &quot;firstName&quot;: &quot;AutoMarcelo&quot;,
+    &quot;lastName&quot;: &quot;UpdatedLastName&quot;,
+    &quot;password&quot;: null,
+    &quot;displayName&quot;: &quot;AutoMarcelo AutoOrn&quot;,
+    &quot;roles&quot;: [
+        &quot;STUDENT&quot;
+    ],
+    &quot;status&quot;: &quot;ACTIVE&quot;
+}&#39;
+    </div>
+
