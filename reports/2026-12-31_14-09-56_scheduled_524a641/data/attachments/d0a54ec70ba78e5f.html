@@ -1,0 +1,40 @@
+<div>POST to http://127.0.0.1:8080/api/users/save</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;email&quot;: &quot;britney.torp.1798726175996.dedb4464@test.local&quot;,
+    &quot;password&quot;: &quot;Password123&quot;,
+    &quot;firstName&quot;: &quot;AutoGabrielle&quot;,
+    &quot;lastName&quot;: &quot;AutoHomenick&quot;,
+    &quot;roles&quot;: [
+        &quot;STUDENT&quot;
+    ],
+    &quot;status&quot;: &quot;ACTIVE&quot;
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJjYWx2aW4ua3VsYXMuMTc5ODcyNjE3NTAwMi5kZjhlMTQ5Y0B0ZXN0LmxvY2FsIiwicm9sZXMiOlsiU1RVREVOVCJdLCJ1c2VySWQiOjM0LCJpYXQiOjE3OTg3MjYxNzUsImV4cCI6MTc5ODgxMjU3NX0.lozvfJI9UUFK5V5yL6uxoYMHlQBejC1n5z_AGNxHhSAwhP3-VlH_Uu6Ot0kPCUrX</div>
+            <div>Accept: */*</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;http://127.0.0.1:8080/api/users/save&#39; -H &#39;Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJjYWx2aW4ua3VsYXMuMTc5ODcyNjE3NTAwMi5kZjhlMTQ5Y0B0ZXN0LmxvY2FsIiwicm9sZXMiOlsiU1RVREVOVCJdLCJ1c2VySWQiOjM0LCJpYXQiOjE3OTg3MjYxNzUsImV4cCI6MTc5ODgxMjU3NX0.lozvfJI9UUFK5V5yL6uxoYMHlQBejC1n5z_AGNxHhSAwhP3-VlH_Uu6Ot0kPCUrX&#39; -H &#39;Accept: */*&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;email&quot;: &quot;britney.torp.1798726175996.dedb4464@test.local&quot;,
+    &quot;password&quot;: &quot;Password123&quot;,
+    &quot;firstName&quot;: &quot;AutoGabrielle&quot;,
+    &quot;lastName&quot;: &quot;AutoHomenick&quot;,
+    &quot;roles&quot;: [
+        &quot;STUDENT&quot;
+    ],
+    &quot;status&quot;: &quot;ACTIVE&quot;
+}&#39;
+    </div>
+
